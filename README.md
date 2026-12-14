@@ -1,4 +1,6 @@
-# SCA/CAF research extension for SU-T
+# SCAF-Tracking
+
+Scale-Controlled Augmentation and Confidence-Adaptive Fusion for Underwater Fish Multi-Object Tracking
 
 This folder is a curated release candidate for the SCA/CAF fish-tracking
 research code, based on the upstream SU-T repository below. It retains the
