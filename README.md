@@ -35,17 +35,22 @@ association.
 
 ## Data and checkpoints
 
-The MFT25 dataset is **not included** in this repository. It is available from
-the [Zenodo record](https://zenodo.org/records/24554325) under restricted
-access. To request access, contact **uuhu02889@gmail.com**. Dataset access is
-subject to the terms specified by the dataset authors and Zenodo record.
+The dataset associated with this work is **Annotated Underwater Fish Detection
+and Multi-Object Tracking Dataset for SCAF-Tracking**. It is not included in
+this repository and is available through its [Zenodo record](https://zenodo.org/records/24554325)
+under restricted access. To request access, contact **uuhu02889@gmail.com**.
+Access is subject to the dataset terms specified by the authors and Zenodo
+record. This is the lab's dataset for the SCAF-Tracking work; it should not be
+confused with MFT25, the separate dataset introduced by the upstream SU-T work.
 
 Pretrained weights are also not included; obtain them from the relevant
 official distribution channels and follow their terms. Do not commit dataset
-files, annotations, or model weights to this repository. After obtaining the
-dataset, the code expects it under the YOLOX data directory (commonly
-`datasets/mft25/`); set `YOLOX_DATADIR` if using another location. Keep required
-pretrained files in a local `pretrained/` directory.
+files, annotations, or model weights to this repository. The inherited SU-T
+configuration uses `mft25` as its default dataset subdirectory name; this is a
+code path convention, not the name or identity of the SCAF-Tracking dataset.
+After obtaining and arranging your dataset in the expected YOLOX/MOT format,
+configure its root with `YOLOX_DATADIR` and the experiment's dataset settings.
+Keep required pretrained files in a local `pretrained/` directory.
 
 ## Environment
 
@@ -93,9 +98,10 @@ tracker's implementation or claim a clean end-to-end reproduction.
 
 ## Attribution and related work
 
-This work builds on **SU-T**, which introduced the MFT25 benchmark and the
-underwater fish tracking framework. Please also cite SU-T when using its
-dataset or code, and follow the MFT25 dataset terms:
+This work builds on the **SU-T** underwater fish tracking framework. The
+SCAF-Tracking dataset described above is a separate lab dataset, not MFT25.
+Please cite the SU-T work when using its code or MFT25 benchmark; if you use
+MFT25, follow its own dataset terms:
 
 > Weiran Li, Yeqiang Liu, Qiannan Guo, Yijie Wei, Hwa Liang Leo, and Zhenbo Li.
 > *When Trackers Date Fish: A Benchmark and Framework for Underwater Multiple
@@ -111,7 +117,8 @@ the dependencies.
 
 ## Release scope
 
-This is a curated research-code release. It excludes MFT25 files, annotations,
-weights, predictions, and training logs. Runtime installation and full
+This is a curated research-code release. It excludes dataset files and
+annotations (including both the SCAF-Tracking dataset and MFT25), weights,
+predictions, and training logs. Runtime installation and full
 end-to-end reproduction have not been independently verified in a clean
 environment; see `docs/RELEASE_AUDIT.md` for details.
