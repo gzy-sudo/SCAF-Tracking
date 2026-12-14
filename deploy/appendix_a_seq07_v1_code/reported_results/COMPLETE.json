@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "sequence": "Sequence_07",
+  "role": "validation-only Appendix A sensitivity rerun",
+  "seed": 0,
+  "unique_training_configs": 13,
+  "metric_rows": 26,
+  "validation_protocol": "See ../README.md; one seed only, standard deviations not estimated.",
+  "input_sha256": {
+    "Checkpoint.pth.tar": "32d89a7bad1ea235ad61ca64b1db280d2105f99348912defad6937390c1f6eb0",
+    "best_ckpt.pth.tar": "5f143ef9bf8280992446ef7ee53412856cb0db7d5e1e25ba9d61ca9184a28bda",
+    "ReID-Checkpoint.pth": "8ffd0c75dbe146c63de76bf3f98987c9542253cb528a9290eaab327ec26965f3",
+    "val.json": "6a0601fa18b8f2ce0c96d451a02791eb888c537940e91dcb2b166e8bf48beb84",
+    "gt.txt": "897709e29ed0ded32379bf8a978dfc368dee79aaaa4e93c5cb6601a119e1a069"
+  },
+  "source_runner_sha256": "4D4BB2E3B69E2574EA3869E3F92D690843AD765181776DA7141A9410A4D15642",
+  "source_exps_sha256": "B784BB6BAE5686C7001C6253141249D72D38153321D553E72B6B0B895882966D",
+  "note": "Predictions, raw logs, local paths, model weights, and annotations are intentionally excluded.",
+  "source_metrics_sha256": "7A21B8DA515626C97B7189E27D5D146C6E163BEEF26EBF7E955AD7DD5E06D4A0",
+  "reported_metrics_sha256": "E48FAA887A099DBDEAD6E9E1C6A3218B6CC96D477248BBF1D25EA1146B092D1A",
+  "source_mean_sd_sha256": "29963D231BBB346104256D30FC6263B7DEA456612CC62DE45977A6352CF0C86B",
+  "reported_mean_sd_sha256": "39B5378780EAF9830E16999F7FB06C779F201A3E3C939755DE4DE57A53FEBED5"
+}

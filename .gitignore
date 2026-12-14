@@ -1,0 +1,54 @@
+.DS_Store
+index.html
+
+# Local datasets/annotations and separately distributed model weights.
+/datasets/
+/MFT25/
+/shared_tracking_inputs/
+/trackeval_data/
+/pretrained/
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+
+# Local evaluation data/outputs may also be nested in experiment folders.
+**/gt.txt
+**/gt/gt.txt
+
+# Generated training/evaluation products and local logs.
+/YOLOX_outputs/
+/build/
+/dist/
+results/
+logs/
+/*_logs/
+*.log
+*.out
+*.err
+
+# Local TrackEval checkout and machine-specific generated evidence.
+/external/TrackEval/
+/trackeval_seq*/
+/trackeval_data*/
+/shared_tracking_input_logs/
+/caf_*_logs/
+/sequence*_logs/
+
+# Python/build/test artifacts.
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local bundles and archives; publish source files instead.
+*.zip
+*.tar.gz
+
+# Editor and operating-system metadata.
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
