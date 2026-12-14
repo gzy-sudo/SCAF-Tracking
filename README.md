@@ -35,12 +35,17 @@ association.
 
 ## Data and checkpoints
 
-Datasets, annotations, and pretrained weights are **not included**. Obtain the
-MFT25 dataset and checkpoints from their official distribution channels and
-follow their licenses and terms. Do not commit data, annotation files, or model
-weights to this repository. The code expects the dataset under the YOLOX data
-directory (commonly `datasets/mft25/`); set `YOLOX_DATADIR` if using another
-location. Keep required pretrained files in a local `pretrained/` directory.
+The MFT25 dataset is **not included** in this repository. It is available from
+the [Zenodo record](https://zenodo.org/records/24554325) under restricted
+access. To request access, contact **uuhu02889@gmail.com**. Dataset access is
+subject to the terms specified by the dataset authors and Zenodo record.
+
+Pretrained weights are also not included; obtain them from the relevant
+official distribution channels and follow their terms. Do not commit dataset
+files, annotations, or model weights to this repository. After obtaining the
+dataset, the code expects it under the YOLOX data directory (commonly
+`datasets/mft25/`); set `YOLOX_DATADIR` if using another location. Keep required
+pretrained files in a local `pretrained/` directory.
 
 ## Environment
 
